@@ -1,0 +1,13 @@
+# Nmap 7.95 scan initiated Thu Aug 28 16:48:36 2025 as: /usr/lib/nmap/nmap --privileged -Pn -p- --min-rate=1000 -T4 -oN nmap_full.txt keos.co
+Nmap scan report for keos.co (35.209.214.180)
+Host is up (0.066s latency).
+rDNS record for 35.209.214.180: 180.214.209.35.bc.googleusercontent.com
+Not shown: 65530 filtered tcp ports (no-response)
+PORT     STATE  SERVICE
+22/tcp   open   ssh
+25/tcp   open   smtp
+443/tcp  open   https
+587/tcp  open   submission
+8080/tcp closed http-proxy
+
+# Nmap done at Thu Aug 28 16:51:54 2025 -- 1 IP address (1 host up) scanned in 197.89 seconds

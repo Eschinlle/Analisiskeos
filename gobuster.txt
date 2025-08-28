@@ -1,0 +1,10 @@
+/privacy             [36m (Status: 301)[0m [Size: 162][34m [--> https://keos.co/privacy/][0m
+/blog                [36m (Status: 301)[0m [Size: 162][34m [--> https://keos.co/blog/][0m
+/images              [36m (Status: 301)[0m [Size: 162][34m [--> https://keos.co/images/][0m
+/legal               [36m (Status: 301)[0m [Size: 162][34m [--> https://keos.co/legal/][0m
+/categories          [36m (Status: 301)[0m [Size: 162][34m [--> https://keos.co/categories/][0m
+/videos              [36m (Status: 301)[0m [Size: 162][34m [--> https://keos.co/videos/][0m
+/eventos             [36m (Status: 301)[0m [Size: 162][34m [--> https://keos.co/eventos/][0m
+/productos           [36m (Status: 301)[0m [Size: 162][34m [--> https://keos.co/productos/][0m
+/sobre               [36m (Status: 301)[0m [Size: 162][34m [--> https://keos.co/sobre/][0m
+/planes              [36m (Status: 301)[0m [Size: 162][34m [--> https://keos.co/planes/][0m

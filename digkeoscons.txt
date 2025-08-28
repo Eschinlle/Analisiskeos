@@ -1,0 +1,21 @@
+
+; <<>> DiG 9.20.11-4+b1-Debian <<>> keos.co NS
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 38349
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; MBZ: 0x0005, udp: 1232
+;; QUESTION SECTION:
+;keos.co.			IN	NS
+
+;; ANSWER SECTION:
+keos.co.		5	IN	NS	charles.ns.cloudflare.com.
+keos.co.		5	IN	NS	olga.ns.cloudflare.com.
+
+;; Query time: 12 msec
+;; SERVER: 192.168.152.2#53(192.168.152.2) (UDP)
+;; WHEN: Wed Aug 27 18:44:59 EDT 2025
+;; MSG SIZE  rcvd: 94
+

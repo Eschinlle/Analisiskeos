@@ -1,0 +1,7 @@
+- Nikto v2.5.0/
++ Target Host: keos.co
++ Target Port: 443
++ GET /hrRj9Aa6.et: The X-Content-Type-Options header is not set. This could allow the user agent to render the content of the site in a different fashion to the MIME type. See: https://www.netsparker.com/web-vulnerability-scanner/vulnerabilities/missing-content-type-header/: 
++ GET Server is using a wildcard certificate: *.keos.co. See: https://en.wikipedia.org/wiki/Wildcard_certificate: 
++ GET /: Retrieved access-control-allow-origin header: *.
++ GET /: The Content-Encoding header is set to "deflate" which may mean that the server is vulnerable to the BREACH attack. See: http://breachattack.com/: 
